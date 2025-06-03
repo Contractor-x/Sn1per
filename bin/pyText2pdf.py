@@ -17,6 +17,8 @@ import time
 import optparse
 import re
 
+import utils.transport
+import utils.session
 LF_EXTRA=0
 LINE_END='\015'
 # form feed character (^L)
